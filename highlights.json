@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:37:16.800Z",
+ "updated": "2026-12-31T13:44:21.301Z",
  "count": 150,
  "items": [
   {
@@ -13,6 +13,20 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/NlQ0bzgwendRUUl6YXlGTFNIb3RzRVNJYVRGTWFuT2VlOEc2Z0ZkdVE1Zz0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1941230/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Olympiakos - AEK",
+   "competition": "GREECE: Super League 1",
+   "thumbnail": "https://www.scorebat.com/og/m/og1941230.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1941230/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-23T18:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/NlQ0bzgwendRUUl6YXlGTFNIb3RzRVNJYVRGTWFuT2VlOEc2Z0ZkdVE1Zz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -137,6 +151,36 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1910583/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Sporting - Estoril",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910583.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910583/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-22T20:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/M04yNFpXckU5RnJyRURRYjNwYjAyRWlUMUdaTERPdzFWem1FSE1LbzZEaz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "3-1 F. Ioannidis",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SUNJY3UxYm5Zd2g1UUFTSGpKK29DRXl1ZU5MNVFBbDR5Q0pDYy9BTEhBcz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-1 Luis Guilherme",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/Ni9UaUVSaXBCdVEwM0hRMTJpRm1TR0txZm4yQkNvZnZKQ1U3L290aUt1VT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 Zalazar",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/TmVVc2ZnTHlBZDE3TXRYK1V3bmtHQ1lWZGkzcVJNOW5BL01tMjVoL0k2MD0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "0-1 Begraoui",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZkUvd2JDZjR6QktuQy9PRjhKNElnei9ZRndUZWYzUWd4bnpQSm9UNkNrbz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/2003374/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
    "title": "Inter Milan - Lazio",
    "competition": "ITALY: Super Cup",
@@ -209,6 +253,24 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/2003374/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Inter Milan - Lazio",
+   "competition": "ITALY: Super Cup",
+   "thumbnail": "https://www.scorebat.com/og/m/og2003374.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/2003374/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-22T20:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/UHpNWGRvYkkyRFFadE8xaXJvSGhGMVNYVFRxSFRvZjJVaVBkSDI2cHBCaz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/L3NuZjZqaGFrbFQxU1NiTDR6SG9vTUFrd0hyaU1DNi9EQTVkMWFiUTNobz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1900601/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
    "title": "Mansfield Town - Leyton Orient",
    "competition": "ENGLAND: League One",
@@ -261,6 +323,20 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ckFnbVhzMmpvdEc2NVErTEY1eXJmSWYxR2J3SWJtYXBkazhtOGxibHJ4Zz0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1900601/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Mansfield Town - Leyton Orient",
+   "competition": "ENGLAND: League One",
+   "thumbnail": "https://www.scorebat.com/og/m/og1900601.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1900601/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-22T19:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ckFnbVhzMmpvdEc2NVErTEY1eXJmSWYxR2J3SWJtYXBkazhtOGxibHJ4Zz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -397,6 +473,40 @@
     {
      "title": "1-0 Gabriel Silva",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OWNrWG1zQXFBanRyU2FrV1UrK25BcEVsREcyUlhwQktYSmtKM1B1cFJwWT0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1910582/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Braga - Academico Viseu",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910582.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910582/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-22T18:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/em5qTi93UXNrd3MyYzlnazJRVUNWZDZDeDFSaWZYcEZWT2RDdWVlSXJRcz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "3-2 Ricardo Horta",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dlpTRE1CcFE2cVR3KzZhSjNzWUsyT1pPU3Rvb2J3Y08yMVIyYUxhU3VFaz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-2 André",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RHhBaEpyclJiQW51Y2JRQWczakVjRzFJWXVLNktyeUpzNW9uVU0xNmxQTT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-1 Pau Victor",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/bDBpNFk4Vk1mU3M2MzJ3aGV6RU5QSzlWd0NyQ0t6ZzhJNWo1V3FaNDR6TT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 Nils Mortimer",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dmF4MU5yOXBwUGZLMENpMW9mWE05ZkprSDNZakU3aVEwWVVHOFd5Z1dYND0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-0 Gabriel Silva",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OWNrWG1zQXFBanRyU2FrV1UrK25BcEVsREcyUlhwQktYSmtKM1B1cFJwWT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -695,6 +805,48 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1910579/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Famalicao - Porto",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910579.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910579/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T20:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OGpQSUV1Y3l6NDNpbkhJK0JiTmhTekJua1hLVW9ycWJrdStJMnN1eFFoMD0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "3-4 P. Rosario",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dnBDZkdDekpMUmNaOUx4WHlqY3ZZWjk2NWJPRFdRWitIeVJOWnNuQ3ZYND0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "3-3 Óscar Aranda",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/cG9kL25LeDRVYUs3bkdnZEZxMUZjaFhrd04rM0RBaDQyeHFiQVBzQVh1VT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-3 Óscar Aranda",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/bmhrUk5Ma0M1eUFiR0FwSndZeDc5RHFnR3IvMHdaNHVvL3pxVUxsQkdLYz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-3 Borja Sainz",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZVNzbTdiVGFPWW0vUnRIN1c2SHI0dmY2Y04rcFN4VE9LU3l6VUxka0dURT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-2 Samu",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RTgwSzdiTjBzZXFhbkplYmUvbzBwYW1KMm9oV2NLMDhUTUNUQzY1Mm1hbz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 Óscar Aranda",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/NURRQUNjeTcrNjRncWs1WVVPYzZsa1lHS2F4Nm8wYkdWYjJXMUZPZWNqST0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "0-1 Samu",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/WEoyQUF0R09QNzMxWndBWHlUVklXeEZjVjQ4SXFTVjJ2SUFKLy9xa0wrRT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1891068/?token=MTQwNjczXzE3OTg1MDc0NDZfOGJmZDU3NjYyMjJlMzZmNzA1ZTVmMGUyMDJjZjAwOWNhZmI3NTJmMQ==",
    "title": "Chelsea - Aston Villa",
    "competition": "ENGLAND: Premier League",
@@ -915,6 +1067,38 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RENrZGRJdkNNZUt4T05kaG52bWx5aWF0NmtINWd5bkFDcm9HWWdvTnZpND0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1891068/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Chelsea - Aston Villa",
+   "competition": "ENGLAND: Premier League",
+   "thumbnail": "https://www.scorebat.com/og/m/og1891068.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1891068/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T20:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/Tll6OHpsRldMQzNGeURXZ2JKR2F3V3FuT2Y4TnZRWHluZmF2ZTF3OExyYz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1911913/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Athletic Bilbao - Real Betis",
+   "competition": "SPAIN: La Liga",
+   "thumbnail": "https://www.scorebat.com/og/m/og1911913.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1911913/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T20:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/a05pOS8rL1JlRXFHMDNOaWJObVMyc002cVlYU3ZMZVFmYVFnZ3dDMHRMQT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RENrZGRJdkNNZUt4T05kaG52bWx5aWF0NmtINWd5bkFDcm9HWWdvTnZpND0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -1213,6 +1397,48 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1910580/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Rio Ave - Benfica",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910580.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910580/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T18:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/aGdHTkVDOHh5VlVmVjExQ2lpeDRKbER6eWZNeDBnQ3JXdW5aYWNNMkkvcz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-5 H. Sudakov",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/L0UrOTIrcGFtaDh4WGVYTlYxaVpzUkhqbm9GbkdycllsUFlZZzV6dDZtaz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "2-4 M. Sellouki",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QTgzK0RKYTJmM3JTQVQ1U2hCTWVtUnAwOGVDWHNsOW5tU211OGV6UFZ2az0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-4 C. Echeverri",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/bnhzMEFjZGlnZWVVNFpJYW9jOGpBbVRFQktJblYvYnJsMkpxblNldThyTT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-3 Pavlidis",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/MFhORXhEMS9yTC9zNys5Tk1DUXdLdDJQM092czJOb1Y3UlZ4TXdsaWdmZz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-2 Pavlidis",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OVpXTmFUUk8vdXBrZndnZ3RWVTZOOXR6Um8weXN5OEJkNVlrelMrdGJDRT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 Alexander Bah",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZjBMd0pnSlo4Q1piL3ozOUtHUDFkVjI4bHRPRGx3bUFjT1Q2UndkZ05Pbz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-0 Tamble Monteiro",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RGNXNFV5anhzV3pGY1pRMXZIQnhTVUxwSFBXd2FOWHNCWU9vdlZiOUlsYz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1937915/?token=MTQwNjczXzE3OTg1MDc0NDZfOGJmZDU3NjYyMjJlMzZmNzA1ZTVmMGUyMDJjZjAwOWNhZmI3NTJmMQ==",
    "title": "Trabzonspor - Kocaelispor",
    "competition": "TURKIYE: Super Lig",
@@ -1507,6 +1733,48 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1937915/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Trabzonspor - Kocaelispor",
+   "competition": "TURKIYE: Super Lig",
+   "thumbnail": "https://www.scorebat.com/og/m/og1937915.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1937915/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T17:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/aTl6eENSUDBwUGhhM2g0U2lXNGVZaDFxS0JzcGttejk4aWRYb1pIQmRBZz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1923702/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Olympiakos Nicosia - Pafos FC",
+   "competition": "CYPRUS: 1. Division",
+   "thumbnail": "https://www.scorebat.com/og/m/og1923702.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1923702/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T17:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/L3ZzWVAzWDZrRE1sSjRhTjVjd2d3cDdhQTFWSVZCKzhIUjNWaTlPQnlNbz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1923700/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Ypsonas - Omonia Aradippou",
+   "competition": "CYPRUS: 1. Division",
+   "thumbnail": "https://www.scorebat.com/og/m/og1923700.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1923700/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-21T17:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/RGlyTUUxaFlvNUVpNkx1WTBqcWFOZklPdEpkczFJRzVHeDVhMitnbzhHUT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1910581/?token=MTQwNjczXzE3OTg0MzA5MjlfNTY2ZTc0NTBmNTZmM2QyZjU5OTc0MDI0NmQzMzgwNjM4ODc1ZDJlYg==",
    "title": "Santa Clara - Guimaraes",
    "competition": "PORTUGAL: Liga Portugal",
@@ -1705,6 +1973,28 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1910581/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Santa Clara - Guimaraes",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910581.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910581/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T20:30:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/b214R3hwaWs1bXhEYkZVS2VNLyszek9wVUtyelpvRG0wU2t2R1NpR3JrZz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 Luis",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/cHhZUzVaOHVXeHVEdHN2R2ozTUptY01lUDEyZDZCdTZIY01yZGRIaXlLWT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "0-1 Gustavo Silva",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QllZNHJMTjN4UEJxQXhHUXdTVnloZUttRUVIci9ueXdCMGhheTlCRG5hQT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1911916/?token=MTQwNjczXzE3OTg0MzA5MjlfNTY2ZTc0NTBmNTZmM2QyZjU5OTc0MDI0NmQzMzgwNjM4ODc1ZDJlYg==",
    "title": "Deportivo - Real Madrid",
    "competition": "SPAIN: La Liga",
@@ -1867,6 +2157,24 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1911916/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Deportivo - Real Madrid",
+   "competition": "SPAIN: La Liga",
+   "thumbnail": "https://www.scorebat.com/og/m/og1911916.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1911916/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T20:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/L0pYVDJaendPMmR0VENJN0VaVVdmK2pnWERhMFpNclBQdkVHT3JLVXJDOD0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/K2ZRS0RxUXEwdk92azR6SmZ0K0dsOXFNUlV1eDF1WCtuR2l2eUlCTnE5cz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1902044/?token=MTQwNjczXzE3OTg0MzA5MjlfNTY2ZTc0NTBmNTZmM2QyZjU5OTc0MDI0NmQzMzgwNjM4ODc1ZDJlYg==",
    "title": "Atalanta - Napoli",
    "competition": "ITALY: Serie A",
@@ -1993,6 +2301,20 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1902044/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Atalanta - Napoli",
+   "competition": "ITALY: Serie A",
+   "thumbnail": "https://www.scorebat.com/og/m/og1902044.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1902044/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T19:45:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/Q3N1cnROaHVkMTNOWm56NkZJbWRyNzVOTVFTYUY5VHB0MjZRbTNmWHp4MD0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1912306/?token=MTQwNjczXzE3OTg0MzA5MjlfNTY2ZTc0NTBmNTZmM2QyZjU5OTc0MDI0NmQzMzgwNjM4ODc1ZDJlYg==",
    "title": "Schalke - Borussia Monchengladbach",
    "competition": "GERMANY: Bundesliga",
@@ -2115,6 +2437,20 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZXhseWRWMng3ZFpkNjBwVit5QzhLWm5GUjB6SjgyQnNnQTEzSUVhV2dSMD0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1912306/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Schalke - Borussia Monchengladbach",
+   "competition": "GERMANY: Bundesliga",
+   "thumbnail": "https://www.scorebat.com/og/m/og1912306.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1912306/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T18:30:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZXhseWRWMng3ZFpkNjBwVit5QzhLWm5GUjB6SjgyQnNnQTEzSUVhV2dSMD0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -2277,6 +2613,24 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OHBTNWwwS0lxL2Z0Ui8xRjVIUjBZU3hHMExWRFBRNmdMOVJLVVdqRVY1ST0=/?token=MTQwNjczXzE3OTg2OTE4MzZfYmYwNDAxN2UyYjI4MDQ1ZTg0ZDQyMGE3OGUzM2EyYjVmMGQyN2QwMg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
+   "id": "https://www.scorebat.com/embed/matchview/1898778/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Westerlo - Gent",
+   "competition": "BELGIUM: First Division A",
+   "thumbnail": "https://www.scorebat.com/og/m/og1898778.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1898778/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T18:15:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/ZGhjdmdvb2lpT0JIMFBrVTdQVVhxdkp5L3R4VlBWc2hjcTlDcmgvV1pmND0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OHBTNWwwS0lxL2Z0Ui8xRjVIUjBZU3hHMExWRFBRNmdMOVJLVVdqRVY1ST0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   },
@@ -2479,6 +2833,28 @@
    ]
   },
   {
+   "id": "https://www.scorebat.com/embed/matchview/1910576/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "title": "Estrela Amadora - Maritimo",
+   "competition": "PORTUGAL: Liga Portugal",
+   "thumbnail": "https://www.scorebat.com/og/m/og1910576.jpeg",
+   "url": "https://www.scorebat.com/embed/matchview/1910576/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==",
+   "date": "2026-12-20T18:00:00+00:00",
+   "videos": [
+    {
+     "title": "Highlights",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/aFNZdC82OHdnT1gzdThxUEp2T3psVVZzdVVydGNQZGNaUHJacDE1Y1JPVT0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "1-1 L. Antonetti",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/OXNLRXJzbC9HVU94Zm1kUmpaY3M4Y1I0NU5ERTRFUTJKckFHWjVzOGNjbz0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    },
+    {
+     "title": "0-1 Simo Bouzaidi",
+     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SVlIMDJpSlNkWFVrYW9HeFMra21sTEQzYVNzNVlyRFB0dmZpWkxZdEJvND0=/?token=MTQwNjczXzE3OTg3MjQ2NjFfMmEyMTdmMzJmYWZkMTRhZDhjMzQ5OTA3ZDk4YzZmNWNkZjY5ZDIyNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
+    }
+   ]
+  },
+  {
    "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg0MzA5MjlfNTY2ZTc0NTBmNTZmM2QyZjU5OTc0MDI0NmQzMzgwNjM4ODc1ZDJlYg==",
    "title": "St. Gilloise - Club Brugge",
    "competition": "BELGIUM: First Division A",
@@ -2655,278 +3031,6 @@
     {
      "title": "Highlights",
      "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/alEyNzNiNEJtdDFKdWVSWkFzRklBbVBqVnRvU3QwU3BaZ2w2dWh6YXJkZz0=/?token=MTQwNjczXzE3OTg1MDc0NDZfOGJmZDU3NjYyMjJlMzZmNzA1ZTVmMGUyMDJjZjAwOWNhZmI3NTJmMQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "title": "St. Gilloise - Club Brugge",
-   "competition": "BELGIUM: First Division A",
-   "thumbnail": "https://www.scorebat.com/og/m/og1898782.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QUt0d2pmblFONUtFMUFPSC9RSGNNTm1iMXhlSDkxL1VReFY1cS8xMlVJcz0=/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    },
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SnJoQ2YrR2Z6QnczdkdIaXMxVld2SXY5am9aUTJpejhqS09YeTdWZmdvbz0=/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "title": "Aris - AEK",
-   "competition": "GREECE: Super League 1",
-   "thumbnail": "https://www.scorebat.com/og/m/og1941242.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dUx2T3dYY2FsNnpPUjBMaVZxRTNrNUt3OC9vRVJhUm5GSGwySVYzYTlWcz0=/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "title": "Getafe - Levante",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911918.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dDZwRU1sS1BSVXVqc1hmWTFNcHFPeW1aOEZrY3ViNWJEc2ZaMVh2eDNlMD0=/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "title": "Alaves - Elche",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911915.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/alEyNzNiNEJtdDFKdWVSWkFzRklBbVBqVnRvU3QwU3BaZ2w2dWh6YXJkZz0=/?token=MTQwNjczXzE3OTg1NTQwNTFfOTc2YjhhZTYxM2JhM2FhYjNmMmQwOTk1YzNkYmIxZTlmN2E3ODE0YQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "title": "St. Gilloise - Club Brugge",
-   "competition": "BELGIUM: First Division A",
-   "thumbnail": "https://www.scorebat.com/og/m/og1898782.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QUt0d2pmblFONUtFMUFPSC9RSGNNTm1iMXhlSDkxL1VReFY1cS8xMlVJcz0=/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    },
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SnJoQ2YrR2Z6QnczdkdIaXMxVld2SXY5am9aUTJpejhqS09YeTdWZmdvbz0=/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "title": "Aris - AEK",
-   "competition": "GREECE: Super League 1",
-   "thumbnail": "https://www.scorebat.com/og/m/og1941242.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dUx2T3dYY2FsNnpPUjBMaVZxRTNrNUt3OC9vRVJhUm5GSGwySVYzYTlWcz0=/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "title": "Getafe - Levante",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911918.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dDZwRU1sS1BSVXVqc1hmWTFNcHFPeW1aOEZrY3ViNWJEc2ZaMVh2eDNlMD0=/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "title": "Alaves - Elche",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911915.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/alEyNzNiNEJtdDFKdWVSWkFzRklBbVBqVnRvU3QwU3BaZ2w2dWh6YXJkZz0=/?token=MTQwNjczXzE3OTg1ODUwODBfOTBiOWIyYThhMjg1MGRkM2UwYThhM2FlNTY0MGExODVhNzE0ZDcwYg==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "title": "St. Gilloise - Club Brugge",
-   "competition": "BELGIUM: First Division A",
-   "thumbnail": "https://www.scorebat.com/og/m/og1898782.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QUt0d2pmblFONUtFMUFPSC9RSGNNTm1iMXhlSDkxL1VReFY1cS8xMlVJcz0=/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    },
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SnJoQ2YrR2Z6QnczdkdIaXMxVld2SXY5am9aUTJpejhqS09YeTdWZmdvbz0=/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "title": "Aris - AEK",
-   "competition": "GREECE: Super League 1",
-   "thumbnail": "https://www.scorebat.com/og/m/og1941242.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dUx2T3dYY2FsNnpPUjBMaVZxRTNrNUt3OC9vRVJhUm5GSGwySVYzYTlWcz0=/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "title": "Getafe - Levante",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911918.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dDZwRU1sS1BSVXVqc1hmWTFNcHFPeW1aOEZrY3ViNWJEc2ZaMVh2eDNlMD0=/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "title": "Alaves - Elche",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911915.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/alEyNzNiNEJtdDFKdWVSWkFzRklBbVBqVnRvU3QwU3BaZ2w2dWh6YXJkZz0=/?token=MTQwNjczXzE3OTg2MDQ4NTNfOWQ5Mzg3MmJhNWJlYWZlYzAwOGMxMTk4ODU4OGUyZjJmOGZkZWJiZA==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "title": "St. Gilloise - Club Brugge",
-   "competition": "BELGIUM: First Division A",
-   "thumbnail": "https://www.scorebat.com/og/m/og1898782.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QUt0d2pmblFONUtFMUFPSC9RSGNNTm1iMXhlSDkxL1VReFY1cS8xMlVJcz0=/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    },
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SnJoQ2YrR2Z6QnczdkdIaXMxVld2SXY5am9aUTJpejhqS09YeTdWZmdvbz0=/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "title": "Aris - AEK",
-   "competition": "GREECE: Super League 1",
-   "thumbnail": "https://www.scorebat.com/og/m/og1941242.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dUx2T3dYY2FsNnpPUjBMaVZxRTNrNUt3OC9vRVJhUm5GSGwySVYzYTlWcz0=/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "title": "Getafe - Levante",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911918.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911918/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dDZwRU1sS1BSVXVqc1hmWTFNcHFPeW1aOEZrY3ViNWJEc2ZaMVh2eDNlMD0=/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "title": "Alaves - Elche",
-   "competition": "SPAIN: La Liga",
-   "thumbnail": "https://www.scorebat.com/og/m/og1911915.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1911915/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/alEyNzNiNEJtdDFKdWVSWkFzRklBbVBqVnRvU3QwU3BaZ2w2dWh6YXJkZz0=/?token=MTQwNjczXzE3OTg2MzczNTZfOWNmYTg5MGNhYmYwNTdhNDNjZGNmYTFhYTJjMzk2ZmY4MmIwYzFjNw==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==",
-   "title": "St. Gilloise - Club Brugge",
-   "competition": "BELGIUM: First Division A",
-   "thumbnail": "https://www.scorebat.com/og/m/og1898782.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1898782/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/QUt0d2pmblFONUtFMUFPSC9RSGNNTm1iMXhlSDkxL1VReFY1cS8xMlVJcz0=/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    },
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/SnJoQ2YrR2Z6QnczdkdIaXMxVld2SXY5am9aUTJpejhqS09YeTdWZmdvbz0=/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
-    }
-   ]
-  },
-  {
-   "id": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==",
-   "title": "Aris - AEK",
-   "competition": "GREECE: Super League 1",
-   "thumbnail": "https://www.scorebat.com/og/m/og1941242.jpeg",
-   "url": "https://www.scorebat.com/embed/matchview/1941242/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==",
-   "date": "2026-12-20T17:30:00+00:00",
-   "videos": [
-    {
-     "title": "Highlights",
-     "embed": "<div style='width:100%;height:0px;position:relative;padding-bottom:56.250%;background:#000;'><iframe src='https://www.scorebat.com/embed/v/dUx2T3dYY2FsNnpPUjBMaVZxRTNrNUt3OC9vRVJhUm5GSGwySVYzYTlWcz0=/?token=MTQwNjczXzE3OTg2NzQzOTNfOTU0YTQxNWEwYzdhMWMwZDlhYmY3OWEzNzBkZDg3YjNjN2M1MDI3ZQ==&utm_source=api&utm_medium=video&utm_campaign=free-feed' frameborder='0' width='100%' height='100%' allowfullscreen allow='autoplay; fullscreen' style='width:100%;height:100%;position:absolute;left:0px;top:0px;overflow:hidden;'></iframe></div>"
     }
    ]
   }
